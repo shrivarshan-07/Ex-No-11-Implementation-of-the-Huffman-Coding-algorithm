@@ -18,8 +18,10 @@ To implement Huffman coding to compress data using Python.
 ## Program
 
 ```python
-## Designed By: Shrivarshan P G
-## Register No: 21225240146
+## Ex. No: 11 -Implementation of the Huffman Coding algorithm
+## Name:   Shrivarshan P G  
+## Reg.No: 212225240146
+
 # Step 1: Get the input string
 input_string = "Shrivarshan"  # Example input string
 # Step 2: Calculate frequency of each character in the input string
